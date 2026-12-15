@@ -1,0 +1,52 @@
+
+QWidget {
+    background-color: #101722;
+    color: #E5EAF1;
+    font-family: "Arial";
+    font-size: 13px;
+}
+
+QLabel#pageTitle {
+    font-size: 27px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+QLabel#pageSubtitle {
+    color: #9BA9BB;
+    font-size: 13px;
+}
+
+QFrame#kpiCard {
+    background-color: #1B2736;
+    border: 1px solid #2B3B4F;
+    border-radius: 10px;
+}
+
+QLabel#kpiValue {
+    font-size: 23px;
+    font-weight: bold;
+    color: #63B3ED;
+}
+
+QLabel#kpiDescription {
+    color: #A9B7C8;
+    font-size: 12px;
+}
+
+QFrame#dashboardPanel {
+    background-color: #1B2736;
+    border: 1px solid #2B3B4F;
+    border-radius: 10px;
+}
+
+QLabel#sectionTitle {
+    font-size: 17px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+QLabel#panelText {
+    color: #B9C6D5;
+    line-height: 1.5;
+}
